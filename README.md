@@ -1,16 +1,39 @@
-# Python Practice
+# Python Practice for Beginners — Daily Python Coding Practice
 
-This repository contains my Python learning journey for Data Science and AI/ML.
+Welcome to my daily Python practice repository. I am Muhammad Shahram Abid, a BS Computer Science student at COMSATS University Islamabad, Vehari Campus. Here I practice Python step by step, from basic concepts to advanced problem solving, for Computer Science, AI, Data Science, Machine Learning and cybersecurity foundations.
 
-## Topics
-- Python Basics
-- Functions
-- Object Oriented Programming
-- NumPy
-- Pandas
-- Matplotlib
-- Data Cleaning
-- Mini Projects
+## What you will find here
+
+- Python basics for beginners
+- Variables, loops, conditions and functions
+- Lists, dictionaries, sets and tuples
+- Object Oriented Programming (OOP) in Python
+- Data Structures and Algorithms practice
+- NumPy and Pandas practice
+- AI and Machine Learning foundations
+- Daily coding practice with simple, readable examples
+
+## Daily practice files
+
+| Date | Topic | File |
+|---|---|---|
+| 7 Dec 2026 | Even number check, vowel count | [daily_practice_2026_12_07.py](Basics/daily_practice_2026_12_07.py) |
+| 8 Dec 2026 | Reverse string, consonants, digit sum, largest number | [daily_practice_2026_12_08.py](Basics/daily_practice_2026_12_08.py) |
+| 9 Dec 2026 | Prime number, factorial, Fibonacci | [daily_practice_2026_12_09.py](Basics/daily_practice_2026_12_09.py) |
+| 10 Dec 2026 | List basics: sum, average, duplicates | [daily_practice_2026_12_10.py](Basics/daily_practice_2026_12_10.py) |
+| 11 Dec 2026 | Dictionary basics and word frequency | [daily_practice_2026_12_11.py](Basics/daily_practice_2026_12_11.py) |
+| 12 Dec 2026 | Sets and tuples basics | [daily_practice_2026_12_12.py](Basics/daily_practice_2026_12_12.py) |
 
 ## Goal
-To master Python for Data Science, Machine Learning, and AI development.
+
+To build strong Python programming logic through daily practice, understand Computer Science concepts deeply, and prepare for AI, Machine Learning, Data Science and software development.
+
+## How to run
+
+```bash
+python Basics/daily_practice_2026_12_12.py
+```
+
+## Keywords
+
+Python, Python for beginners, learn Python, Python practice, Python exercises, coding practice, Computer Science, BSCS, AI, Machine Learning, Data Science, NumPy, Pandas, OOP, DSA, COMSATS, Pakistan
