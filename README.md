@@ -23,6 +23,9 @@ Welcome to my daily Python practice repository. I am Muhammad Shahram Abid, a BS
 | 10 Dec 2026 | List basics: sum, average, duplicates | [daily_practice_2026_12_10.py](Basics/daily_practice_2026_12_10.py) |
 | 11 Dec 2026 | Dictionary basics and word frequency | [daily_practice_2026_12_11.py](Basics/daily_practice_2026_12_11.py) |
 | 12 Dec 2026 | Sets and tuples basics | [daily_practice_2026_12_12.py](Basics/daily_practice_2026_12_12.py) |
+| 13 Dec 2026 | Functions basics | [daily_practice_2026_12_13.py](Basics/daily_practice_2026_12_13.py) |
+| 14 Dec 2026 | String basics | [daily_practice_2026_12_14.py](Basics/daily_practice_2026_12_14.py) |
+| 15 Dec 2026 | Loops practice: for, while, nested loops, break with flag | [daily_practice_2026_12_15.py](Basics/daily_practice_2026_12_15.py) |
 
 ## Goal
 
@@ -31,7 +34,7 @@ To build strong Python programming logic through daily practice, understand Comp
 ## How to run
 
 ```bash
-python Basics/daily_practice_2026_12_12.py
+python Basics/daily_practice_2026_12_15.py
 ```
 
 ## Keywords
