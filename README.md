@@ -26,6 +26,7 @@ Welcome to my daily Python practice repository. I am Muhammad Shahram Abid, a BS
 | 13 Dec 2026 | Functions basics | [daily_practice_2026_12_13.py](Basics/daily_practice_2026_12_13.py) |
 | 14 Dec 2026 | String basics | [daily_practice_2026_12_14.py](Basics/daily_practice_2026_12_14.py) |
 | 15 Dec 2026 | Loops practice: for, while, nested loops, break with flag | [daily_practice_2026_12_15.py](Basics/daily_practice_2026_12_15.py) |
+| 16 Dec 2026 | List comprehensions: squares, passed-marks filter, word lengths, uppercase names, numbered list | [daily_practice_2026_12_16.py](Basics/daily_practice_2026_12_16.py) |
 
 ## Goal
 
@@ -34,7 +35,7 @@ To build strong Python programming logic through daily practice, understand Comp
 ## How to run
 
 ```bash
-python Basics/daily_practice_2026_12_15.py
+python Basics/daily_practice_2026_12_16.py
 ```
 
 ## Keywords
