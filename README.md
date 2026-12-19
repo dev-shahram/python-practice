@@ -29,6 +29,7 @@ Welcome to my daily Python practice repository. I am Muhammad Shahram Abid, a BS
 | 16 Dec 2026 | List comprehensions: squares, passed-marks filter, word lengths, uppercase names, numbered list | [daily_practice_2026_12_16.py](Basics/daily_practice_2026_12_16.py) |
 | 17 Dec 2026 | Dictionary practice: .get() safe lookup, dictionary comprehensions, letter counts | [daily_practice_2026_12_17.py](Basics/daily_practice_2026_12_17.py) |
 | 18 Dec 2026 | enumerate, zip and tuple unpacking | [daily_practice_2026_12_18.py](Basics/daily_practice_2026_12_18.py) |
+| 19 Dec 2026 | Functions practice: default parameters, multiple return values, keyword arguments | [daily_practice_2026_12_19.py](Basics/daily_practice_2026_12_19.py) |
 
 ## Goal
 
@@ -37,7 +38,7 @@ To build strong Python programming logic through daily practice, understand Comp
 ## How to run
 
 ```bash
-python Basics/daily_practice_2026_12_18.py
+python Basics/daily_practice_2026_12_19.py
 ```
 
 ## Keywords
