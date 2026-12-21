@@ -31,6 +31,7 @@ Welcome to my daily Python practice repository. I am Muhammad Shahram Abid, a BS
 | 18 Dec 2026 | enumerate, zip and tuple unpacking | [daily_practice_2026_12_18.py](Basics/daily_practice_2026_12_18.py) |
 | 19 Dec 2026 | Functions practice: default parameters, multiple return values, keyword arguments | [daily_practice_2026_12_19.py](Basics/daily_practice_2026_12_19.py) |
 | 20 Dec 2026 | Lambda functions and sorting with key | [daily_practice_2026_12_20.py](Basics/daily_practice_2026_12_20.py) |
+| 21 Dec 2026 | File handling basics (write, read, append) | [daily_practice_2026_12_21.py](Basics/daily_practice_2026_12_21.py) |
 
 ## Goal
 
@@ -39,7 +40,7 @@ To build strong Python programming logic through daily practice, understand Comp
 ## How to run
 
 ```bash
-python Basics/daily_practice_2026_12_20.py
+python Basics/daily_practice_2026_12_21.py
 ```
 
 ## Keywords
